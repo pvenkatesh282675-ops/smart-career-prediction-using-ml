@@ -91,7 +91,7 @@ smart-career-prediction-using-ml/
 │── requirements.txt
 
 # 1️⃣ Clone the Repository
-git clone https://github.com/Sharatpsd/smart-career-prediction-using-ml.git
+git clone https://github.com/pvenkatesh282675-ops/smart-career-prediction-using-ml.git
 cd smart-career-prediction-using-ml
 
 # 2️⃣ Install Dependencies
